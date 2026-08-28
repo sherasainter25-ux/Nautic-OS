@@ -1,2 +1,3 @@
 # Nautic-OS
-Maritime Sensor Syste,
+Maritime Sensor System
+
